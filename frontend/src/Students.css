@@ -1,0 +1,346 @@
+.students-page {
+    padding: 34px 38px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.students-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.students-eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #7b8c60;
+}
+
+.students-heading h1 {
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.students-heading p:last-child {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.add-student-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 7px;
+    background: #687d48;
+    color: white;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.add-student-btn:hover {
+    background: #52653a;
+}
+
+.student-summary {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 19px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    width: fit-content;
+    min-width: 210px;
+    margin-bottom: 20px;
+}
+
+.student-summary-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 9px;
+    color: #687d48;
+    background: #edf1e5;
+}
+
+.student-summary div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.student-summary span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.student-summary strong {
+    font-size: 22px;
+}
+
+.students-table-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 22px;
+}
+
+.students-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.students-toolbar h3 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.students-toolbar p {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 6px;
+}
+
+.students-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border: 1px solid var(--border);
+    background: var(--background);
+    color: var(--muted);
+    padding: 10px;
+    border-radius: 7px;
+    width: 245px;
+}
+
+.students-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    color: var(--text);
+    font-size: 11px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.students-table th {
+    padding: 13px 12px;
+    font-size: 9px;
+    letter-spacing: 0.8px;
+    color: var(--muted);
+    background: var(--background);
+}
+
+.students-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--text);
+}
+
+.student-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.student-avatar {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e9eedf;
+    color: #65794a;
+    font-weight: 700;
+}
+
+.student-name-cell div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.student-name-cell strong {
+    font-size: 11px;
+}
+
+.student-name-cell span {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.student-status {
+    background: #edf3e8;
+    color: #627b47;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+.student-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.student-actions button,
+.modal-heading button {
+    display: grid;
+    place-items: center;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+}
+
+.student-actions button:hover {
+    color: #687d48;
+}
+
+.student-actions .delete-action:hover {
+    color: #cf5d54;
+}
+
+.empty-students {
+    text-align: center;
+    padding: 30px !important;
+    color: var(--muted) !important;
+}
+
+.student-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: #141a1680;
+    display: grid;
+    place-items: center;
+    padding: 15px;
+}
+
+.student-modal {
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--surface);
+    color: var(--text);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 50px #0002;
+}
+
+.modal-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 22px;
+}
+
+.modal-heading h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.modal-heading p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.student-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.student-modal form label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.student-modal form input,
+.student-modal form select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid var(--border);
+    background: var(--background);
+    color: var(--text);
+    border-radius: 6px;
+    outline: none;
+    font-size: 12px;
+}
+
+.student-modal form input:focus,
+.student-modal form select:focus {
+    border-color: #81965f;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.cancel-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+
+.student-detail-list {
+    display: grid;
+    gap: 8px;
+}
+
+.student-detail-list p {
+    font-size: 12px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 760px) {
+    .students-page {
+        padding: 25px 15px;
+    }
+
+    .students-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .students-search {
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) {
+    .students-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
